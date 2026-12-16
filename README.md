@@ -53,7 +53,7 @@ Moving toward **Senior Data Engineer** and **AI / GenAI Engineer** scope: RAG ar
 
 ## Tech stack
 
-**Lakehouse and processing**
+**Lakehouse processing Skills**
 
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![Dagster](https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge)
@@ -96,7 +96,7 @@ Moving toward **Senior Data Engineer** and **AI / GenAI Engineer** scope: RAG ar
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Scala](https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
