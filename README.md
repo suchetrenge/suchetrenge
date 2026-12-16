@@ -51,35 +51,17 @@ Moving toward **Senior Data Engineer** and **AI / GenAI Engineer** scope: RAG ar
 
 ---
 
-## Azure and AWS, side by side
-
-I design for both clouds, so I think in terms of the pattern first and the service second.
-
-| Capability | Azure | AWS |
-|---|---|---|
-| Data lake storage | ADLS Gen2 | Amazon S3 |
-| Managed Spark | Databricks, Synapse | AWS Glue, Databricks |
-| Streaming ingestion | Event Hubs | Kinesis / Kafka |
-| Serverless compute | Azure Functions | AWS Lambda |
-| Scheduling and triggers | Dagster, Argo Workflows, Event Hub sensors | CloudWatch schedules, S3 event notifications |
-| Secrets and identity | Key Vault, managed identity | Secrets Manager, IAM roles |
-| Warehouse and BI | Synapse, Databricks SQL, Power BI | Snowflake (Snowpipe), Power BI |
-| Containers | AKS | EKS |
-
----
-
 ## Tech stack
 
 **Lakehouse and processing**
 
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge)
-![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Dagster](https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Spark SQL](https://img.shields.io/badge/Spark_SQL-D6336C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Structured Streaming](https://img.shields.io/badge/Structured_Streaming-E25A1C?style=for-the-badge)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop_MapReduce-C9A227?style=for-the-badge&logo=apachehadoop&logoColor=white)
-![Hive](https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black)
+![Python](https://img.shields.io/badge/Hadoop_MapReduce-C9A227?style=for-the-badge&logo=apachehadoop&logoColor=white)
 
 **Azure**
 
@@ -103,7 +85,6 @@ I design for both clouds, so I think in terms of the pattern first and the servi
 
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 ![Snowpipe](https://img.shields.io/badge/Snowpipe-14B8A6?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 **Orchestration and platform**
 
