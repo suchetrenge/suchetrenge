@@ -124,8 +124,6 @@ Moving toward **Senior Data Engineer** and **AI / GenAI Engineer** scope: RAG ar
 
 ## Let's connect
 
-I'm always happy to talk about lakehouse architecture, streaming, cross-cloud pipeline design and the move from data engineering to AI engineering.
-
 <p align="center">
   <a href="https://www.linkedin.com/in/suchet-renge-0b621725/"><img src="https://img.shields.io/badge/LinkedIn-suchet--renge-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
